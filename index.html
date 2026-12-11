@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ReGen Construction Assistant</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f2f6f3;
+  color: #24352b;
+}
+header {
+  background: #174d35;
+  color: white;
+  padding: 25px 15px;
+  text-align: center;
+}
+main {
+  padding: 25px 18px;
+  max-width: 650px;
+  margin: auto;
+}
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 18px 0;
+  box-shadow: 0 2px 8px #0001;
+}
+button {
+  background: #24764d;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 7px;
+  font-size: 16px;
+}
+input {
+  width: 90%;
+  padding: 12px;
+  margin: 12px 0;
+  border: 1px solid #bbb;
+  border-radius: 7px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🌱 ReGen</h1>
+<p>Smart Construction. Sustainable Future.</p>
+</header>
+
+<main>
+<div class="card">
+<h2>Welcome to ReGen!</h2>
+<p>Your smart construction assistant for sustainable building solutions.</p>
+</div>
+
+<div class="card">
+<h2>♻️ Sustainable Materials</h2>
+<p>Explore eco-friendly materials for your construction projects.</p>
+</div>
+
+<div class="card">
+<h2>🤖 Construction Assistant</h2>
+<p>What would you like help with?</p>
+<input id="question" placeholder="Ask your construction question">
+<button onclick="ask()">Submit</button>
+<p id="answer"></p>
+</div>
+</main>
+
+<script>
+function ask() {
+  let q = document.getElementById("question").value;
+  document.getElementById("answer").innerText =
+    q.trim() ? "Your question: " + q + ". Our construction assistant will help you soon!" :
+    "Please enter your question.";
+}
+</script>
+
+</body>
+</html>
